@@ -23,6 +23,13 @@ window.TOMROF_CONTENT = {
       "photoCredit": "Eric Morere",
       "instrument": "Batterie",
       "bio": "Ancien batteur des Sévères, avec deux albums chez L’Autre Distribution, Fred Maggesi partage son parcours entre compositions, reprises, enregistrements en studio et tournées en France, en Allemagne, en Italie, en Suisse, en Belgique et au Luxembourg.\n\nDu rock des années 1980 à la chanson des années 2000, il a participé à de nombreux projets : The Dirteez, avec un album produit par Chris Wilson des Flamin’ Groovies ; Nazim, avec un album mixé par Dominique Brusson (Dominique A, Miossec) ; et Paradis Minuit (ex-OTH).\n\nIl a joué avec des musiciens des Têtes Raides, de la Mano Negra, de FFF et de Jean Leloup, et assuré les premières parties de Sanseverino, Noir Désir, Tryo, La Rue Kétanou, Les Ogres de Barback et Yann Tiersen. Son parcours l’a mené notamment au Zénith, au Gibus Club à Paris, à la Maroquinerie, au Rockstore et au Printemps de Bourges."
+    },
+    {
+      "name": "Vincent M.",
+      "photo": "./vincent-m.jpg",
+      "photoAlt": "Portrait de Vincent M.",
+      "instrument": "Saxophone",
+      "bio": "Vincent est biberonné aux tubes des années 70 et 80, aux rythmiques pop et rock et au sax à toutes les sauces… C’est vite plié, ce sera le saxo.\n\nDès lors, la musique tisse le fil de sa vie, des sections de cuivres aux big bands, avec deux pauses pour deux albums solo. Puis viennent le Thunder Tina Tribute, le Phil Collins Expérience et, aujourd’hui, le Majestic Band."
     }
   ],
   "concerts": [],
